@@ -1,0 +1,31 @@
+{
+  "name": "enfantsrichesdeprimess/my-project",
+  "description": "A small collection wrapper for working with arrays in PHP",
+  "type": "library",
+  "license": "MIT",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Alexey Krasov",
+      "role": "Developer"
+    }
+  ],
+  "keywords": [
+    "php",
+    "collection",
+    "array",
+    "mvc"
+  ],
+  "homepage": "https://github.com/enfantsrichesdeprimess/my-project",
+  "support": {
+    "source": "https://github.com/enfantsrichesdeprimess/my-project"
+  },
+  "require": {
+    "php": "^8.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "Practice\\Collect\\": "src/"
+    }
+  }
+}
